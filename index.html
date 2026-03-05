@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Bunny's Cafe — Coffee That Defies Gravity</title>
+  <meta name="description" content="Bunny's Cafe — A futuristic, anti-gravity themed café experience. Premium coffee, artisan treats, and vibes from another dimension." />
+  <meta name="keywords" content="Bunny's Cafe, futuristic cafe, anti-gravity coffee, neon cafe" />
+
+  <!-- Favicon (inline SVG as data-URI) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🐰</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ Floating Particle Background ============ -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============ Navigation ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="Bunny's Cafe Home">
+        <span class="logo-icon">🐰</span>
+        <span>Bunny's Cafe</span>
+      </a>
+
+      <!-- Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger (mobile) -->
+      <div class="nav-hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ Hero Section ============ -->
+  <section class="hero" id="hero">
+    <div class="container">
+
+      <!-- Left — Text content -->
+      <div class="hero-content">
+        <span class="hero-badge">🚀 Anti-Gravity Experience</span>
+        <h1 class="hero-title">
+          Welcome to<br />
+          <span class="neon-text">Bunny's Cafe</span>
+        </h1>
+        <p class="hero-subtitle">
+          Coffee that defies gravity. Step into a world where every sip lifts you above the ordinary — futuristic vibes, cosmic flavors, and an experience unlike any other.
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">
+            <span>✨ Explore Menu</span>
+          </a>
+          <a href="#about" class="btn btn-outline">
+            Learn More →
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>50+</h3>
+            <p>Unique Drinks</p>
+          </div>
+          <div class="stat-item">
+            <h3>12K+</h3>
+            <p>Happy Visitors</p>
+          </div>
+          <div class="stat-item">
+            <h3>4.9★</h3>
+            <p>Rating</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right — Floating visual -->
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="images/floating-coffee.png" alt="Floating coffee cup in anti-gravity" />
+          <!-- Orbit ring with floating elements -->
+          <div class="orbit-ring">
+            <div class="orbit-item">☕</div>
+            <div class="orbit-item">🍩</div>
+            <div class="orbit-item">🐰</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ About Section ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <span class="section-tag reveal">🌌 Our Story</span>
+      <h2 class="section-title reveal">
+        More Than Just a <span class="accent">Cafe</span>
+      </h2>
+      <p class="about-description reveal">
+        Bunny's Cafe is an inter-dimensional haven where gravity takes a break and coffee takes center stage. We blend futuristic vibes with artisan coffee to create an experience that floats above the rest.
+      </p>
+
+      <!-- About cards -->
+      <div class="about-grid">
+        <!-- Card 1 -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">🎨</div>
+          <h3>Cosmic Vibes</h3>
+          <p>Immerse yourself in a space-themed ambience with neon lights, floating decor, and an atmosphere that feels otherworldly.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">☕</div>
+          <h3>Premium Beans</h3>
+          <p>We source the finest single-origin beans from across the galaxy — roasted to perfection and brewed with precision.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">✨</div>
+          <h3>Floating Ambience</h3>
+          <p>From levitating cups to zero-gravity seating zones, every detail is designed to make you feel weightless and free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Menu Section ============ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <span class="section-tag reveal">📋 Our Menu</span>
+      <h2 class="section-title reveal">
+        Crafted in <span class="accent">Zero Gravity</span>
+      </h2>
+      <p class="section-subtitle reveal" style="margin: 0 auto;">
+        Each drink and treat is a cosmic creation — crafted to float your taste buds into orbit.
+      </p>
+
+      <div class="menu-grid">
+        <!-- Espresso -->
+        <div class="menu-card reveal">
+          <div class="menu-card-emoji">☕</div>
+          <h3>Espresso</h3>
+          <p class="price">$4.50</p>
+          <p class="description">Bold, concentrated, and pure — the rocket fuel of coffee lovers.</p>
+          <button class="order-btn">🛒 Order Now</button>
+        </div>
+
+        <!-- Cappuccino -->
+        <div class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="images/cappuccino.png" alt="Cappuccino" />
+          </div>
+          <h3>Cappuccino</h3>
+          <p class="price">$5.20</p>
+          <p class="description">Silky foam swirls with rich espresso in a cosmic dance.</p>
+          <button class="order-btn">🛒 Order Now</button>
+        </div>
+
+        <!-- Latte -->
+        <div class="menu-card reveal">
+          <div class="menu-card-emoji">🥛</div>
+          <h3>Latte</h3>
+          <p class="price">$5.50</p>
+          <p class="description">Creamy, smooth, and perfectly balanced — a hug in a cup.</p>
+          <button class="order-btn">🛒 Order Now</button>
+        </div>
+
+        <!-- Chocolate Donut -->
+        <div class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="images/floating-donut.png" alt="Chocolate Donut" />
+          </div>
+          <h3>Chocolate Donut</h3>
+          <p class="price">$3.80</p>
+          <p class="description">Glazed perfection — chocolate decadence that orbits your senses.</p>
+          <button class="order-btn">🛒 Order Now</button>
+        </div>
+
+        <!-- Strawberry Milkshake -->
+        <div class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="images/strawberry-milkshake.png" alt="Strawberry Milkshake" />
+          </div>
+          <h3>Strawberry Milkshake</h3>
+          <p class="price">$6.00</p>
+          <p class="description">A pink nebula of fresh strawberries, cream, and stardust sweetness.</p>
+          <button class="order-btn">🛒 Order Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Gallery Section ============ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <span class="section-tag reveal">📸 Gallery</span>
+      <h2 class="section-title reveal">
+        Snapshots from <span class="accent">Another Dimension</span>
+      </h2>
+      <p class="section-subtitle reveal" style="margin: 0 auto;">
+        A visual tour of the Bunny's Cafe universe — where every corner is picture-perfect.
+      </p>
+
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-item reveal">
+          <img src="images/floating-coffee.png" alt="Floating coffee in anti-gravity" />
+          <div class="gallery-overlay">
+            <h4>Anti-Gravity Brew</h4>
+            <p>Our signature floating espresso experience</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="gallery-item reveal">
+          <img src="images/bunny-mascot.png" alt="Bunny mascot in space" />
+          <div class="gallery-overlay">
+            <h4>Meet Bun-Bun</h4>
+            <p>Our cosmic bunny mascot</p>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="gallery-item reveal">
+          <img src="images/cappuccino.png" alt="Neon cappuccino art" />
+          <div class="gallery-overlay">
+            <h4>Neon Latte Art</h4>
+            <p>Handcrafted masterpieces in every cup</p>
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="gallery-item reveal">
+          <img src="images/floating-donut.png" alt="Floating donut" />
+          <div class="gallery-overlay">
+            <h4>Zero-G Treats</h4>
+            <p>Desserts that defy the laws of physics</p>
+          </div>
+        </div>
+        <!-- Item 5 -->
+        <div class="gallery-item reveal">
+          <img src="images/strawberry-milkshake.png" alt="Neon milkshake" />
+          <div class="gallery-overlay">
+            <h4>Cosmic Shakes</h4>
+            <p>A taste of the milky way</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Contact Section ============ -->
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <!-- Left - Info -->
+      <div class="contact-info reveal">
+        <span class="section-tag">💬 Get in Touch</span>
+        <h2>Let's Connect Across the <span class="accent">Galaxy</span></h2>
+        <p>Have a question, a cosmic idea, or just want to say hi? Drop us a message and we'll beam back a reply faster than light.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📍</div>
+          <span>42 Nebula Street, Star City, SC 00001</span>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📧</div>
+          <span>hello@bunnyscafe.space</span>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📞</div>
+          <span>+1 (800) BUNNY-00</span>
+        </div>
+      </div>
+
+      <!-- Right - Form -->
+      <form class="contact-form reveal" id="contactForm" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Astro Bunny" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="astro@galaxy.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" placeholder="Tell us something cosmic..." required></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          <span>🚀 Send Message</span>
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <span class="logo-icon">🐰</span>
+        <span>Bunny's Cafe</span>
+      </div>
+      <p class="footer-tagline">"Where coffee floats above expectations."</p>
+
+      <!-- Social icons (emoji placeholders) -->
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram" title="Instagram">📸</a>
+        <a href="#" aria-label="Twitter / X" title="Twitter">🐦</a>
+        <a href="#" aria-label="Facebook" title="Facebook">📘</a>
+        <a href="#" aria-label="TikTok" title="TikTok">🎵</a>
+      </div>
+
+      <p class="footer-bottom">&copy; 2026 Bunny's Cafe. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============ JavaScript ============ -->
+  <script src="script.js"></script>
+
+</body>
+</html>
